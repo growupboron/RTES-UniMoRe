@@ -1,6 +1,6 @@
 # RTES-UniMoRe
 
-This is a course project for the postgraduate level course of [Real Time Embedded Systems](https://unimore.coursecatalogue.cineca.it/insegnamenti/2022/24604/2021/10003/10300?coorte=2022&schemaid=20417) taught at [DIEF, UniMoRe](https://inginf.unimore.it/laurea-magistrale-ing-inf/).
+This is a course project for the postgraduate level course of [Real Time Embedded Systems](https://unimore.coursecatalogue.cineca.it/insegnamenti/2025/29136/2025/10000/10968?coorte=2025&schemaid=21745) taught at [DIEF, UniMoRe](https://inginf.unimore.it/laurea-magistrale-ing-inf/).
 
 Project objectives mentioned [here](./Objectives/).
 
