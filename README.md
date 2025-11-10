@@ -60,3 +60,21 @@ _(Repeat environment sourcing for each new terminal or put it into the .bashrc f
 2. Increase kd: Gradually increase kd to dampen the oscillations. This helps stabilize the system.
 
 3. Adjust ki: Finally, increase ki to eliminate any steady-state error. Be careful, as too high a ki can reintroduce instability.
+
+#
+```
+cd /media/boron/data/RTES-UniMoRe/turtlebot_ws
+colcon build --packages-select autonomous_navigation
+```
+```
+Run (Separate Terminals)
+
+ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
+(Insert Aruco_Box randomly)
+
+ros2 launch turtlebot3_navigation2 navigation2.launch.py use_sim_time:=True 
+(Set initial pose in RViz using "2D Pose Estimate" button)
+
+ros2 launch autonomous_navigation autonomous_nav_launch.py
+
+```

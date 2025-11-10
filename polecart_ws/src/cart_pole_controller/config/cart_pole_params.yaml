@@ -6,9 +6,9 @@ cart_pole_controller:
     kd: 5.0 # Derivative Gain (kd): Reacts to the rate of change of the error. It helps dampen the oscillations. (Set second)
 
     # Oscillatory Response
-    # kp: 25.0
-    # ki: 0.0
-    # kd: 0.0
+    kp: 25.0
+    ki: 0.0
+    kd: 0.0
 
     # Small Response
     # kp: 10.0
